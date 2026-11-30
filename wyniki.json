@@ -61,7 +61,7 @@
         "cd_k": "",
         "price": "274,96",
         "msn_recommendation": "Zdecydowanie kup",
-        "analyst_count": 60
+        "analyst_count": 59
     },
     {
         "name": "DAVE (Dave Inc.)",
@@ -85,7 +85,7 @@
         "cd_k": "",
         "price": "30,39",
         "msn_recommendation": "Zdecydowanie kup",
-        "analyst_count": 26
+        "analyst_count": 25
     },
     {
         "name": "WGS (GeneDx Holdings Corp.)",
@@ -155,7 +155,7 @@
         "name": "REA (REA Group)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "161,85",
+        "price": "162,64",
         "msn_recommendation": "Kup",
         "analyst_count": 15
     }
