@@ -35,15 +35,15 @@
         "name": "AAPL (Apple)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "358,54",
+        "price": "350,40",
         "msn_recommendation": "Kup",
-        "analyst_count": 45
+        "analyst_count": 44
     },
     {
         "name": "NVDA (Nvidia)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "150,49",
+        "price": "157,04",
         "msn_recommendation": "Kup",
         "analyst_count": 63
     },
@@ -51,7 +51,7 @@
         "name": "MSFT (Microsoft)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "492,85",
+        "price": "474,34",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 58
     },
@@ -59,7 +59,7 @@
         "name": "GOOGL (Alphabet)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "274,96",
+        "price": "300,33",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 59
     },
@@ -67,7 +67,7 @@
         "name": "DAVE (Dave Inc.)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "246,37",
+        "price": "251,64",
         "msn_recommendation": "Kup",
         "analyst_count": 16
     },
@@ -75,7 +75,7 @@
         "name": "LEU (Centrus Energy Corp.)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "85,43",
+        "price": "93,49",
         "msn_recommendation": "Kup",
         "analyst_count": 21
     },
@@ -83,15 +83,15 @@
         "name": "KTOS (Kratos Defense & Security)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "30,39",
+        "price": "30,98",
         "msn_recommendation": "Zdecydowanie kup",
-        "analyst_count": 25
+        "analyst_count": 26
     },
     {
         "name": "WGS (GeneDx Holdings Corp.)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "49,13",
+        "price": "57,08",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 8
     },
@@ -99,7 +99,7 @@
         "name": "STZ (Constellation Brands)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "140,98",
+        "price": "139,40",
         "msn_recommendation": "Kup",
         "analyst_count": 25
     },
@@ -133,21 +133,13 @@
         "cd_k": "",
         "price": "689,20",
         "msn_recommendation": "Kup",
-        "analyst_count": 34
-    },
-    {
-        "name": "WPL (WIRTUALNA)",
-        "br_recommendation": "akumuluj",
-        "cd_k": "+25,53%",
-        "price": "55,00",
-        "msn_recommendation": "Zdecydowanie kup",
-        "analyst_count": 6
+        "analyst_count": 36
     },
     {
         "name": "AMZN (Amazon)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "254,12",
+        "price": "260,46",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 62
     },
@@ -155,8 +147,16 @@
         "name": "REA (REA Group)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "162,64",
+        "price": "160,45",
         "msn_recommendation": "Kup",
         "analyst_count": 15
+    },
+    {
+        "name": "DVL (DEVELIA)",
+        "br_recommendation": "kupuj",
+        "cd_k": "+2,85%",
+        "price": "8,40",
+        "msn_recommendation": "Zdecydowanie kup",
+        "analyst_count": 6
     }
 ]
