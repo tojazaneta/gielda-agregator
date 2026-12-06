@@ -37,7 +37,7 @@
         "cd_k": "",
         "price": "345,87",
         "msn_recommendation": "Kup",
-        "analyst_count": 44
+        "analyst_count": 45
     },
     {
         "name": "NVDA (Nvidia)",
@@ -61,7 +61,7 @@
         "cd_k": "",
         "price": "285,39",
         "msn_recommendation": "Zdecydowanie kup",
-        "analyst_count": 59
+        "analyst_count": 60
     },
     {
         "name": "DAVE (Dave Inc.)",
@@ -85,7 +85,7 @@
         "cd_k": "",
         "price": "30,89",
         "msn_recommendation": "Zdecydowanie kup",
-        "analyst_count": 26
+        "analyst_count": 25
     },
     {
         "name": "WGS (GeneDx Holdings Corp.)",
@@ -133,7 +133,7 @@
         "cd_k": "",
         "price": "689,20",
         "msn_recommendation": "Kup",
-        "analyst_count": 36
+        "analyst_count": 34
     },
     {
         "name": "AMZN (Amazon)",
@@ -152,11 +152,11 @@
         "analyst_count": 15
     },
     {
-        "name": "DVL (DEVELIA)",
+        "name": "BFT (BENEFIT)",
         "br_recommendation": "kupuj",
-        "cd_k": "+2,85%",
-        "price": "8,40",
+        "cd_k": "+6,82%",
+        "price": "6160,00",
         "msn_recommendation": "Zdecydowanie kup",
-        "analyst_count": 6
+        "analyst_count": 9
     }
 ]
