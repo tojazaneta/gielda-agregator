@@ -3,7 +3,7 @@
         "name": "LPP",
         "br_recommendation": "kupuj",
         "cd_k": "+18,48%",
-        "price": "28 700,00",
+        "price": "31 320,00",
         "msn_recommendation": "Kup",
         "analyst_count": 13
     },
@@ -27,7 +27,7 @@
         "name": "JMT (JERONIMO)",
         "br_recommendation": "trzymaj",
         "cd_k": "+6,05%",
-        "price": "87,95",
+        "price": "85,30",
         "msn_recommendation": "Kup",
         "analyst_count": 21
     },
@@ -43,7 +43,7 @@
         "name": "NVDA (Nvidia)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "128,01",
+        "price": "119,22",
         "msn_recommendation": "Kup",
         "analyst_count": 65
     },
@@ -75,9 +75,9 @@
         "name": "LEU (Centrus Energy Corp.)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "69,68",
+        "price": "69,77",
         "msn_recommendation": "Kup",
-        "analyst_count": 21
+        "analyst_count": 22
     },
     {
         "name": "KTOS (Kratos Defense & Security)",
@@ -99,7 +99,7 @@
         "name": "STZ (Constellation Brands)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "140,76",
+        "price": "140,75",
         "msn_recommendation": "Kup",
         "analyst_count": 25
     },
@@ -107,7 +107,7 @@
         "name": "ZAL (Zalando SE)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "125,00",
+        "price": "116,25",
         "msn_recommendation": "Kup",
         "analyst_count": 24
     },
@@ -115,7 +115,7 @@
         "name": "MUR (MURAPOL)",
         "br_recommendation": "kupuj",
         "cd_k": "+21,63%",
-        "price": "38,85",
+        "price": "35,60",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 6
     },
@@ -123,7 +123,7 @@
         "name": "PCO (PEPCO)",
         "br_recommendation": "kupuj",
         "cd_k": "+20,16%",
-        "price": "50,92",
+        "price": "51,00",
         "msn_recommendation": "Kup",
         "analyst_count": 12
     },
@@ -131,7 +131,7 @@
         "name": "PLTR (Palantir Technologies)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "689,20",
+        "price": "736,30",
         "msn_recommendation": "Kup",
         "analyst_count": 36
     },
@@ -147,7 +147,7 @@
         "name": "REA (REA Group)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "161,00",
+        "price": "159,37",
         "msn_recommendation": "Kup",
         "analyst_count": 15
     },
@@ -155,7 +155,7 @@
         "name": "BFT (BENEFIT)",
         "br_recommendation": "kupuj",
         "cd_k": "+6,82%",
-        "price": "6160,00",
+        "price": "6735,00",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 10
     }
