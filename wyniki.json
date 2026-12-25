@@ -35,7 +35,7 @@
         "name": "AAPL (Apple)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "342,43",
+        "price": "345,67",
         "msn_recommendation": "Kup",
         "analyst_count": 44
     },
@@ -43,7 +43,7 @@
         "name": "NVDA (Nvidia)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "140,81",
+        "price": "141,83",
         "msn_recommendation": "Kup",
         "analyst_count": 65
     },
@@ -51,7 +51,7 @@
         "name": "MSFT (Microsoft)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "460,21",
+        "price": "466,63",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 58
     },
@@ -59,7 +59,7 @@
         "name": "GOOGL (Alphabet)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "289,42",
+        "price": "292,91",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 61
     },
@@ -67,7 +67,7 @@
         "name": "DAVE (Dave Inc.)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "236,22",
+        "price": "237,96",
         "msn_recommendation": "Kup",
         "analyst_count": 17
     },
@@ -75,7 +75,7 @@
         "name": "LEU (Centrus Energy Corp.)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "79,49",
+        "price": "79,67",
         "msn_recommendation": "Kup",
         "analyst_count": 22
     },
@@ -83,7 +83,7 @@
         "name": "KTOS (Kratos Defense & Security)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "33,90",
+        "price": "33,60",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 25
     },
@@ -91,7 +91,7 @@
         "name": "WGS (GeneDx Holdings Corp.)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "53,27",
+        "price": "54,14",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 7
     },
@@ -99,7 +99,7 @@
         "name": "STZ (Constellation Brands)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "134,63",
+        "price": "133,89",
         "msn_recommendation": "Kup",
         "analyst_count": 25
     },
@@ -139,7 +139,7 @@
         "name": "AMZN (Amazon)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "273,24",
+        "price": "274,21",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 63
     },
