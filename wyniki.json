@@ -133,7 +133,7 @@
         "cd_k": "",
         "price": "846,80",
         "msn_recommendation": "Kup",
-        "analyst_count": 38
+        "analyst_count": 37
     },
     {
         "name": "AMZN (Amazon)",
@@ -157,6 +157,6 @@
         "cd_k": "+6,82%",
         "price": "7000,00",
         "msn_recommendation": "Zdecydowanie kup",
-        "analyst_count": 9
+        "analyst_count": 10
     }
 ]
