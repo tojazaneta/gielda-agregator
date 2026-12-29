@@ -3,7 +3,7 @@
         "name": "LPP",
         "br_recommendation": "kupuj",
         "cd_k": "+18,48%",
-        "price": "32 420,00",
+        "price": "32 340,00",
         "msn_recommendation": "Kup",
         "analyst_count": 13
     },
@@ -27,7 +27,7 @@
         "name": "JMT (JERONIMO)",
         "br_recommendation": "trzymaj",
         "cd_k": "+6,05%",
-        "price": "81,45",
+        "price": "84,85",
         "msn_recommendation": "Kup",
         "analyst_count": 21
     },
@@ -35,7 +35,7 @@
         "name": "AAPL (Apple)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "345,67",
+        "price": "343,76",
         "msn_recommendation": "Kup",
         "analyst_count": 44
     },
@@ -43,7 +43,7 @@
         "name": "NVDA (Nvidia)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "141,83",
+        "price": "141,85",
         "msn_recommendation": "Kup",
         "analyst_count": 65
     },
@@ -51,7 +51,7 @@
         "name": "MSFT (Microsoft)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "466,63",
+        "price": "463,73",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 58
     },
@@ -59,7 +59,7 @@
         "name": "GOOGL (Alphabet)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "292,91",
+        "price": "290,16",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 61
     },
@@ -67,7 +67,7 @@
         "name": "DAVE (Dave Inc.)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "237,96",
+        "price": "222,27",
         "msn_recommendation": "Kup",
         "analyst_count": 17
     },
@@ -75,7 +75,7 @@
         "name": "LEU (Centrus Energy Corp.)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "79,67",
+        "price": "78,93",
         "msn_recommendation": "Kup",
         "analyst_count": 22
     },
@@ -83,15 +83,15 @@
         "name": "KTOS (Kratos Defense & Security)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "33,60",
+        "price": "32,87",
         "msn_recommendation": "Zdecydowanie kup",
-        "analyst_count": 25
+        "analyst_count": 24
     },
     {
         "name": "WGS (GeneDx Holdings Corp.)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "54,14",
+        "price": "52,44",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 7
     },
@@ -99,7 +99,7 @@
         "name": "STZ (Constellation Brands)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "133,89",
+        "price": "130,92",
         "msn_recommendation": "Kup",
         "analyst_count": 25
     },
@@ -115,7 +115,7 @@
         "name": "MUR (MURAPOL)",
         "br_recommendation": "kupuj",
         "cd_k": "+21,63%",
-        "price": "37,40",
+        "price": "38,00",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 6
     },
@@ -123,7 +123,7 @@
         "name": "PCO (PEPCO)",
         "br_recommendation": "kupuj",
         "cd_k": "+20,16%",
-        "price": "49,11",
+        "price": "48,62",
         "msn_recommendation": "Kup",
         "analyst_count": 12
     },
@@ -131,7 +131,7 @@
         "name": "PLTR (Palantir Technologies)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "846,80",
+        "price": "855,90",
         "msn_recommendation": "Kup",
         "analyst_count": 37
     },
@@ -139,7 +139,7 @@
         "name": "AMZN (Amazon)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "274,21",
+        "price": "274,04",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 63
     },
@@ -147,7 +147,7 @@
         "name": "REA (REA Group)",
         "br_recommendation": "Kupuj",
         "cd_k": "",
-        "price": "162,13",
+        "price": "164,60",
         "msn_recommendation": "Kup",
         "analyst_count": 15
     },
@@ -155,7 +155,7 @@
         "name": "BFT (BENEFIT)",
         "br_recommendation": "kupuj",
         "cd_k": "+6,82%",
-        "price": "7000,00",
+        "price": "7085,00",
         "msn_recommendation": "Zdecydowanie kup",
         "analyst_count": 10
     }
